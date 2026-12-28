@@ -1,15 +1,9 @@
-# Rediseño Oncopalacios
+# Oncopalacios · Rediseño profesional
 
-Paleta solicitada: azul marino y verde turquesa. Tonos propuestos: `#102d47` y `#087f83`; acento claro `#42c7be`. Todos se ajustan en las variables de `styles.css`.
+Nueva identidad editorial en azul petróleo, verde turquesa, blanco cálido y detalles arena. La página conserva las dos fotografías profesionales reales, sus datos de contacto, mapas, teleconsulta y acceso privado al sistema médico. La lectura y las acciones de contacto están optimizadas para móvil y escritorio. Se organiza la trayectoria profesional, se conserva la información de orientación clínica previa y se añade un enlace a información pública del Instituto Nacional del Cáncer.
 
-La propuesta mantiene fotografías, datos de contacto, formación y contenidos médicos existentes. Añade reservas desde la portada, mapas de los consultorios, navegación por sección y un menú móvil accesible.
+La página sigue siendo estática y no recibe ni almacena datos clínicos. Las citas se coordinan por los canales previamente publicados. No se modifica el dominio ni el sistema SIS Medical.
 
 ## Publicación y reversión
 
-Los cambios se entregan en una rama independiente mediante una solicitud de cambios (pull request). La página publicada permanece en la versión actual hasta integrar la propuesta en `main`.
-
-Versión original: `61dd19ca9b9bcd0d89c83e99d676440f1c08a93f`.
-
-Antes de integrar: cerrar la solicitud descarta la propuesta sin afectar la página.
-
-Después de integrar mediante un merge: usar **Revert** en la solicitud integrada crea otra solicitud que restaura la versión anterior. Integrar esa reversión vuelve a publicar el diseño previo, conservando el historial. Evitar sobrescribir el historial o usar un push forzado.
+El sitio se publica desde la rama principal en GitHub Pages. Los cambios se preparan y prueban antes de integrar la solicitud de cambios. El diseño anterior queda disponible en el historial Git; si es necesario, revertir la solicitud integrada vuelve a publicar la versión precedente sin reescribir el historial.
